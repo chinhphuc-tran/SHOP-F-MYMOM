@@ -1,0 +1,15 @@
+[project]
+name = "quanly-cuahang"
+version = "1.0.0"
+description = "Quản lý hộ kinh doanh bán lẻ"
+requires-python = ">=3.10"
+dependencies = ["flet==1.1.4", "openpyxl>=3.1", "segno>=1.6", "reportlab>=4.0"]
+
+[tool.flet]
+product = "Quản lý cửa hàng"
+org = "vn.cuahang"
+
+[tool.flet.app]
+path = "."
+module = "main"
+exclude = ["tests", "data", "backups", ".venv", "build"]

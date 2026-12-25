@@ -1,0 +1,7 @@
+flet==1.1.4
+flet-desktop==1.1.4
+flet-web==1.1.4
+openpyxl>=3.1
+segno>=1.6
+reportlab>=4.0
+pytest>=8
